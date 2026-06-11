@@ -43,8 +43,8 @@ itself as a legitimate application.
 - IOA Name: IOCPolicySHA256Critical
 - Assigned to: Thumma Dinesh
 
-![Detections List](01-detections-list.png)
-![Detection Detail](02-detection-detail.png)
+![Detections List](01-detections-list.png.png)
+![Detection Detail](02-detection-detail.png.png)
 
 ---
 
@@ -69,7 +69,7 @@ legitimate software like Microsoft Office has very high
 global prevalence. A rare executable masquerading as 
 Office is highly suspicious.
 
-![Hash Activity](03-hash-activity.png)
+![Hash Activity](03-hash-activity.png.png)
 
 **Intelligence Tab findings:**
 
@@ -86,7 +86,7 @@ destruction, and lateral movement across networks.
 **Verdict at this stage: 🔴 TRUE POSITIVE — 
 Ransomware confirmed on host HACKBOOK**
 
-![Hash Intelligence](04-hash-intelligence-chaosransomware.png)
+![Hash Intelligence](04-hash-intelligence-chaosransomware.png.png)
 
 ---
 
@@ -107,7 +107,7 @@ The fact that 0 files were quarantined confirmed that
 the ransomware was still active and uncontained on 
 HACKBOOK — requiring immediate response action.
 
-![Scan Results](05-scan-results.png)
+![Scan Results](05-scan-results.png.png)
 
 ---
 
@@ -128,7 +128,7 @@ network shares.
 - Host status: Offline ✅
 - Host successfully isolated from network
 
-![Network Containment](06-network-containment-pending.png)
+![Network Containment](06-network-containment-pending.png.png)
 
 **Action 2 — RTR Attempted**
 Real Time Response (RTR) session was attempted to connect 
